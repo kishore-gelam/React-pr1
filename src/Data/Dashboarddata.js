@@ -41,7 +41,7 @@ export const kpiCards = [
   {
     key: "collection",
     label: "Total Collection",
-    value: "₹58.4M",
+    value: "₹108.4M",
     trend: "down",
     trendValue: "2.3%",
     color: "red",
