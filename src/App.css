@@ -49,7 +49,7 @@ body {
 .sidebar-brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   padding: 8px 8px 24px;
 }
 
@@ -68,7 +68,7 @@ body {
 
 .sidebar-title {
   font-weight: 600;
-  font-size: 15px;
+  font-size: 12px;
 }
 
 .sidebar-nav {
@@ -81,7 +81,7 @@ body {
 .nav-item {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 13px;
   border: none;
   background: transparent;
   color: rgba(255, 255, 255, 0.82);
@@ -227,7 +227,7 @@ body {
 /* ---------- Content ---------- */
 
 .app-content {
-  padding: 28px 32px 48px;
+  padding: 29px 32px 48px;
   display: flex;
   flex-direction: column;
   gap: 22px;
@@ -245,7 +245,7 @@ body {
 .filter-field {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
   min-width: 160px;
 }
 
@@ -262,7 +262,7 @@ body {
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   padding: 10px 12px;
-  font-size: 14px;
+  font-size: 15px;
   background: var(--card-bg);
   color: var(--text);
   outline: none;
@@ -274,7 +274,7 @@ body {
   gap: 8px;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 0 12px;
+  padding: 0 13px;
   background: var(--card-bg);
   color: var(--muted);
 }
